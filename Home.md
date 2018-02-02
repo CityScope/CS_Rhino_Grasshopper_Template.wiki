@@ -12,7 +12,8 @@ Before running the project, you need the following software to be installed:
 * Open Rhino file "CityScope_RH_GH_Template.3dm";
 * Type "grasshopper" in command line of Rhino window to open Grasshopper window; 
 * In Grasshopper window, open file "CityScope_RH_GH_Template.gh"
-
+* Arrange the windows like the following screenshot
+![file opened](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Screenshot%202018-02-02%2016.47.43.png)
 
 _Maintained by Ryan Yan Zhang @popabczhang._
 
