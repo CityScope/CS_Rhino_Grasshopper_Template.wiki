@@ -22,7 +22,8 @@ Before running the project, you need the following software to be installed:
  * * A webcam stream component which looks at the Lego color tags at the bottom of the CityScope table. This is default method. 
 * In "ANALYSIS" section, we have the minimal example of visualizing a heat-map according to the distance. 
 * In "OUTPUT" section, we have the 2D Lego grid visualization for projection, the 3D city visualization for vertical display, and the json text composer and sender to CityI/O server. 
-
+![json text composer](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Wiki_ScreenShot%20Annotations_json%20composer-01.png)
+![sender to CityI/O server](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Wiki_ScreenShot%20Annotations_json%20sender-02.png)
 
 
 _Maintained by Ryan Yan Zhang @popabczhang._
