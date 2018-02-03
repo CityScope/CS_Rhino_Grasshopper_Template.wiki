@@ -8,7 +8,7 @@ Before running the project, you need the following software to be installed:
 * [Grasshopper](https://www.rhino3d.com/download/grasshopper/1.0/wip/rc) Version 0.9.0076. Grasshopper is a visual programming plugin for Rhino. 
 * [Firefly](http://fireflyexperiments.com/download/) Latest version. Firefly is a plugin for grasshopper to support webcam streaming. 
 * [Python for Grasshopper](http://www.food4rhino.com/app/ghpython) Latest version. For running Python scripts in Grasshopper. 
-## Instructions
+## Getting Started
 * Open Rhino file "CityScope_RH_GH_Template.3dm".
 * Type "grasshopper" in the command line of Rhino window to open Grasshopper window.
 * In Grasshopper window, open file "CityScope_RH_GH_Template.gh".
@@ -24,7 +24,14 @@ Before running the project, you need the following software to be installed:
 * In "OUTPUT" section, we have the 2D Lego grid visualization for projection, the 3D city visualization for vertical display, and the json text composer and sender to CityI/O server. 
 ![json text composer](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Wiki_ScreenShot%20Annotations_json%20composer-01.png)
 ![sender to CityI/O server](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Wiki_ScreenShot%20Annotations_json%20sender-02.png)
-
+## Switch Input Data Source
+_To be updated..._
+## Camera Calibration
+_To be updated..._
+## 3D Projection Mapping
+_To be updated..._
+## Heatmap and Spatial Analysis
+_To be updated..._
 
 _Maintained by Ryan Yan Zhang @popabczhang._
 
