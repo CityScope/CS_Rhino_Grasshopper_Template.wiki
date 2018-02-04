@@ -30,7 +30,7 @@ Before running the project, you need the following software to be installed:
 * In Grasshopper window, got to menu "View>Zoom>Zoom Extents". You will see the whole structure of the Grasshopper file. There are three main sections: "INPUT", "ANALYSIS", "OUTPUT". 
 ![grasshopper sections](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Screenshot%202018-02-02%2016.56.12.png)
 
-* In "INPUT" section, we have 3 input option for the city data. More details in the [Switch Input Data Source](#Switch Input Data Source) session below. 
+* In "INPUT" section, we have 3 input option for the city data. More details in the [Switch Input Data Source](#switch-input-data-source) session below. 
 
 * In "ANALYSIS" section, we have the minimal example of visualizing a heat-map according to the distance. 
 
@@ -41,7 +41,7 @@ Before running the project, you need the following software to be installed:
 
 ## Switch Input Data Source
 
-user can simply select in the dropdown list in the "Input Option Selection" section under "INPUT" section for one out of three options to input the city data:
+User can simply select in the dropdown list in the "Input Option Selection" section under "INPUT" section for one out of three options to input the city data:
 1) Option 1 - Text - A 2D grid text of building type ids;
 2) Option 2 - WebCam SnapShot - A bitmap that allows you to use a snapshot of the camera stream, in case you don't have a physical table but wants to learn to calibrate the camera;
 3) Option 3 - WebCam Steam - A webcam stream component which looks at the Lego color tags at the bottom of the CityScope table. This is default method. 
