@@ -48,10 +48,15 @@ User can simply select in the dropdown list in the "Input Option Selection" sect
 ![input option selection](https://github.com/CityScope/CS_Rhino_Grasshopper_Template/raw/master/wiki/Screenshot%202018-02-03%2022.10.26.png)
 
 
-## Camera Calibration
+## Camera Scanning Calibration
+
+### Scanning Position Calibration
 
 _To be updated..._
 
+### Scanning Color Calibration
+[Youtube Tutorial:](https://www.youtube.com/watch?v=BLoxzm5MD4Q)  
+[![Scanning Color Calibration Youtube Tutorial](https://img.youtube.com/vi/BLoxzm5MD4Q/0.jpg)](https://www.youtube.com/watch?v=BLoxzm5MD4Q)
 
 ## 3D Projection Mapping
 
